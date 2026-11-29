@@ -10,5 +10,11 @@
         "name": "Dhruv Patel",
         "email": "dhruvvpatel12@gmail.com",
         "password": "123123123"
+    },
+    {
+        "id": 3,
+        "name": "Dhruv Patel",
+        "email": "swaminarayan15@gmail.com",
+        "password": "456456456"
     }
 ]

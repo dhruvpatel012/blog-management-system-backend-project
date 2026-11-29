@@ -1,1 +1,10 @@
-[]
+[
+    {
+        "id": 1,
+        "title": "Northpole",
+        "author": "Jitesh Donga",
+        "category": "Navalkatha",
+        "content": " Focuses on Gopal Patel, a young engineering student feeling trapped by academic pressure and an unwanted life path as he searches for himself and pushes back against the world around him.",
+        "createdAt": "11/29/2026"
+    }
+]
