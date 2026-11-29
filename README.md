@@ -4,7 +4,7 @@ A lightweight Node.js blog management app built with **Express**, **EJS**, **coo
 
 ## Features
 
-- Cookie-based authentication (`httpOnly`, `sameSite: "lax"`)
+- Cookie-based authentication
 - Protected dashboard and blog routes via `authMiddleware`
 - Full Blog CRUD (list, create, edit, delete)
 - Server-rendered EJS views with shared header/footer partials and responsive CSS
